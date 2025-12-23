@@ -1,0 +1,235 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth; /* Плавная прокрутка */
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* --- Палитра --- */
+        :root {
+            --primary-green: #2E7D32;   /* Темно-зеленый */
+            --light-green: #81C784;     /* Светло-зеленый */
+            --pale-green: #E8F5E9;      /* Очень бледный */
+            --accent-green: #4CAF50;    /* Яркий акцент */
+            --earth-brown: #5D4037;     /* Земляной (для контраста) */
+            --white: #ffffff;
+        }
+
+        /* --- Навигация --- */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: var(--light-green);
+            padding: 15px 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 20px;
+        }
+
+        nav a {
+            color: var(--primary-green);
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: darkgreen;
+        }
+
+        /* --- Общие стили секций --- */
+        section {
+            min-height: 100vh; /* Секция занимает всю высоту экрана */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--white);
+        }
+
+        p {
+            max-width: 800px;
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--accent-green);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn:hover {
+            background-color: var(--primary-green);
+        }
+
+        /* --- 1. Главный экран 1 --- */
+        #home {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://s1.1zoom.ru/b5050/234/Fields_490106_1920x1080.jpg') no-repeat center center/cover;
+            color: var(--white);
+        }
+
+        #home h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        /* --- 2. О нас --- */
+        #about {
+            background-color: var(--primary-green);
+        }
+
+        #about p {
+            color: var(--white);
+        }
+
+        #about h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--white);
+        }
+
+        .cards-container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background: var(--pale-green);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            width: 300px;
+            border-top: 5px solid var(--light-green);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background: var(--white);
+        }
+
+
+        /* --- 3. Продукция --- */
+        #products {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://abrakadabra.fun/uploads/posts/2022-03/1648284239_4-abrakadabra-fun-p-trava-vid-sverkhu-6.jpg') no-repeat center center/cover;
+            color: var(--white);
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        .product-item {
+            background-color: var(--primary-green);
+            color: white;
+            padding: 40px;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .product-item:hover {
+            transform: translateY(-5px);
+            background-color: var(--accent-green);
+        }
+
+        /* --- 4. Технологии --- */
+        #tech {
+            background-color: var(--primary-green);
+        }
+
+        #tech p {
+            color: var(--white);
+        }
+
+        #tech li {
+            color: var(--white);
+        }
+
+        #tech .tech-desc {
+            border-left: 4px solid var(--pale-green);
+            padding-left: 20px;
+            text-align: left;
+        }
+
+        /* --- 5. Контакты --- */
+        #contact {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://www.apk-inform.com/uploads/DESIGN/Redaktsiya/2024/%D0%A0%D0%90%D0%97%D0%9D%D0%9E%D0%95/2.jpg') no-repeat center center/cover;
+            color: var(--white);
+        }
+
+        a {
+            color: var(--light-green);
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 1.5rem;
+            transition: color 0.3s;
+        }
+
+        a:hover {
+            color: var(--pale-green);
+        }
+
+        input, textarea {
+            margin-bottom: 15px;
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            font-family: inherit;
+        }
+
+        footer {
+            margin-top: 50px;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+
+        /* Адаптивность для мобильных */
+        @media (max-width: 768px) {
+            #home h1 { font-size: 2.5rem; }
+            h2 { font-size: 2rem; }
+            nav ul { flex-wrap: wrap; }
+        }
